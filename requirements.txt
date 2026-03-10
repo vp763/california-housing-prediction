@@ -1,0 +1,11 @@
+# California Housing Price Prediction
+# Python library requirements
+# Install all with: pip install -r requirements.txt
+
+pandas>=1.5.0
+numpy>=1.23.0
+matplotlib>=3.6.0
+scikit-learn>=1.2.0
+scipy>=1.9.0
+jupyter>=1.0.0
+notebook>=6.5.0
